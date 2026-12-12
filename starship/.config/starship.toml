@@ -79,7 +79,7 @@ $cmd_duration\
 [╰─](fg:arrow)$character\
 """
 
-add_newline = true
+add_newline = false
 
 palette = "normal"
 
