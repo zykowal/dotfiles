@@ -1,0 +1,47 @@
+prefer-no-csd true
+
+overview {
+    zoom 0.4
+}
+
+animations {
+    on
+    slowdown 1.0
+}
+
+layout {
+    gaps 2
+    border {
+        off
+    }
+    focus-ring {
+        off
+    }
+}
+
+layer-rule {
+    match namespace="^wallpaper-overview$"
+    place-within-backdrop true
+}
+
+blur {
+  passes 2
+  offset 2.0
+  noise 0.02
+  saturation 1.4
+}
+
+window-rule {
+  exclude app-id=r#"helium"#
+  geometry-corner-radius 12
+  clip-to-geometry true
+  opacity 0.88
+
+  // Avoid drawing borders with the translucent window background.
+  draw-border-with-background false
+
+  background-effect {
+    blur true
+    xray false
+  }
+}

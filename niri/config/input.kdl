@@ -1,0 +1,24 @@
+hotkey-overlay {
+    skip-at-startup
+}
+
+cursor {
+    hide-when-typing
+}
+
+input {
+    keyboard {
+        xkb {
+            layout "us"
+            options "grp:alt_shift_toggle"
+        }
+        repeat-delay 250
+        repeat-rate 20
+    }
+    touchpad {
+        tap
+        natural-scroll
+        accel-profile "flat"
+        click-method "clickfinger"
+    }
+}

@@ -1,0 +1,5 @@
+output "eDP-1" {
+    // disable laptop build-in display
+    // off
+    scale 1.0
+}
