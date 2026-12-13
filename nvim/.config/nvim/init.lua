@@ -205,12 +205,12 @@ do
     require("mini.jumpchar").jump()
   end, { desc = "Jump to visible character", silent = true })
 
-	require("mini.session").setup()
+  require("mini.session").setup()
   vim.keymap.set("n", "<leader>ss", require("mini.session").load, { desc = "Restore current session" })
   vim.keymap.set("n", "<leader>sl", require("mini.session").load_last, { desc = "Restore last session" })
   vim.keymap.set("n", "<leader>sS", require("mini.session").select, { desc = "Select session" })
 
-  require("mini.terminal").setup()
+ 	require("mini.terminal").setup()
 	require("mini.lightline").setup()
 	require("mini.theme").setup()
 	require("mini.transparent").setup()
